@@ -1,0 +1,1 @@
+**# # Welcome to snake game wiki page**
