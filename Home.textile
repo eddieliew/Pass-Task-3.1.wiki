@@ -22,10 +22,10 @@ The rules are simple as they are, the rules are followed by the description belo
 5.	The score will get higher as the fruit being eaten.
 6.	There will a sound while the fruit is being eaten.
 7.	The player has to avoid running towards the wall or its own tail.
-8.	* If the snake runs to a wall or eating its own tall means the player has a loss.
-* 9.	A sound of defeat will come out.
+8.	If the snake runs to a wall or eating its own tall means the player has a loss.
+9.	A sound of defeat will come out.
 
 These are the rules for the game we’ve created. It’s like playing the classic snake game when we have during the 90’s.
 
 6. Assets and Resources needed for Esurient Snake.
-Eat(Munch) Sound Effect
+* [Eat(Munch) Sound Effect](https://www.youtube.com/watch?v=Zm7Sbb9bzi8)
