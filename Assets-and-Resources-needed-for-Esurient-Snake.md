@@ -8,3 +8,4 @@ These are several things that are needed for our game, the sound effects and ima
 * Head
 * Body
 * Fruit
+* Wall 
