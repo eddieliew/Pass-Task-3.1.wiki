@@ -1,5 +1,4 @@
 Game Screens and Flow
-![screen flow](images/Screen Flow.png)
 
 [Screen Flow](images/Screen Flow.png)
 
