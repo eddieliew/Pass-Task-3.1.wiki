@@ -11,24 +11,3 @@ The title of this game is Esurient Snake which the snake is always hungry and yo
 
 2.0 Overview of GamePlay 
 The Snake game is the snake object eating food which is a square object that will grow the size of the snake in terms of length and the player is not allowed to bite the snake's body if the player does the snake will die and the game will restart. The snake has a specific length, so there is a moving tail a fixed number of units away from the head. The snake's head cannot hit the border of the screen and its own body or else the snake will die. The speed of the snake moving will increase by the length of the snake to increase the difficulties. The player could choose the initial speed of the snake by choosing the difficulties: easy, moderate or hard.
-
-5. How to play Esurient Snake?
-The rules are simple as they are, the rules are followed by the description below:
-
-# 1.	Player can only turn upward, downward, left and right with the keys W, S, A, D.
-# 2.	The player must move the snake toward the fruit to eat it.
-# 3.	The snake will grow longer and longer as it continues to eat the fruit.
-# 4.	Once a fruit is being eaten, a score is collected.
-# 5.	Score will get higher as fruit being eaten.
-# 6.	There will a sound while the fruit is being eaten.
-# 7.	The player has to avoid running towards the wall or its own tail.
-# 8.	If the snake runs to a wall or eating it’s own tall mean the player has loss.
-# 9.	A sound of defeat will come out.
-
-These are the rules for the game we’ve created. It’s like playing the classic snake game when we have during the 90’s. 
-
-6. Assets and Resources needed for Esurient Snake.
-These are few set needed for the game:
-
-1. Losing Sound Effect
-2. "Eating ":file:///C:/Users/brand/Desktop/(Eat%20munch)%20Sound%20effect.mp3
