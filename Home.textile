@@ -31,4 +31,4 @@ These are the rules for the game we’ve created. It’s like playing the classi
 These are few set needed for the game:
 
 1. Losing Sound Effect
-2. "Eating Sound Effect":file:///C:/Users/brand/Desktop/(Eat%20munch)%20Sound%20effect.mp3
+2. "Eating ":file:///C:/Users/brand/Desktop/(Eat%20munch)%20Sound%20effect.mp3
