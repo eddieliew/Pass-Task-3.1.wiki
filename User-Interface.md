@@ -9,7 +9,7 @@ When player starts the program, the splash screen will appear and follow by the 
 
 ### In-game
 
-![In-Game UI](https://github.com/eddieliew/Pass-Task-3.1/blob/master/Images/Game.png)
+![In-Game UI](https://github.com/eddieliew/Pass-Task-3.1/blob/master/Images/Game%20.png)
 
 
 ### Select Difficulties
